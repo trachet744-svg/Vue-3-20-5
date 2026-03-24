@@ -1,0 +1,19 @@
+{
+  "products": [
+    {
+      "name": "Laptop",
+      "price": 1200,
+       "image": "car.jpg"
+    },
+    {
+      "name": "car",
+      "price": 150,
+      "image": "car.jpg"
+    },
+    {
+      "name": "jeep",
+      "price": 80,
+       "image": "car.jpg"
+    }
+  ]
+}
